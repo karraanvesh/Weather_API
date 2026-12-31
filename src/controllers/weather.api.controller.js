@@ -1,8 +1,9 @@
-import getWeatherDataService from "../services/weather.api.service.js";
+import { getWeatherDataRedis } from "../repository/weather.api.repository.js";
 
 export default async function getWeatherDataController() {
     try {
-        const weatherData = await getWeatherDataService();
+        const cityCode = "London,UK";
+        const weatherData = await getWeatherDataRedis(cityCode);
 
         console.log(`Weather details are : \n` , weatherData);
     } catch (error) {
