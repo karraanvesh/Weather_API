@@ -18,4 +18,8 @@ export const redisConfig = {
     REDIS_SERVER_URL : process.env.REDIS_SERVER_URL || "redis://localhost:6379"
 }
 
+export const serverConfig = {
+    PORT : process.env.PORT || "8080"
+};
+
 export default urlConfig;
